@@ -1,20 +1,20 @@
 {
-  "revision_utc": "2026-11-27T22:20:48+00:00",
+  "revision_utc": "2026-11-28T21:23:08+00:00",
   "fuente": "https://www.sugese.fi.cr/cr/es/estadisticas.html",
   "estado": "accesible",
-  "sha256_indice": "40cee53704ca9ebbaf35c9f29d75aac244db991420727ddf9cbd546c6090cff9",
+  "sha256_indice": "146461127a84b38668b1e58638131cae5819f41daa57583b845f92c7465ffc29",
   "fuentes_consultadas": [
     {
       "nombre": "Índice de estadísticas",
       "url": "https://www.sugese.fi.cr/cr/es/estadisticas.html",
       "resultado": "accesible",
-      "sha256": "40cee53704ca9ebbaf35c9f29d75aac244db991420727ddf9cbd546c6090cff9"
+      "sha256": "146461127a84b38668b1e58638131cae5819f41daa57583b845f92c7465ffc29"
     },
     {
       "nombre": "Mapa público del sitio",
       "url": "https://www.sugese.fi.cr/sitemap.xml",
       "resultado": "accesible",
-      "sha256": "44b4de86f060f6bd1af93ac551c1b5bbc7692d31cd04d99e9fc757a7b9daedce"
+      "sha256": "f157ae2f463cc87cd964cc5551cedc7617688bc743811563cd819e738dd30b35"
     },
     {
       "nombre": "Boletín diciembre 2025",
