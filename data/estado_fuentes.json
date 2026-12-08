@@ -1,14 +1,14 @@
 {
-  "revision_utc": "2026-12-06T21:30:06+00:00",
+  "revision_utc": "2026-12-08T03:11:37+00:00",
   "fuente": "https://www.sugese.fi.cr/cr/es/estadisticas.html",
   "estado": "accesible",
-  "sha256_indice": "47a7c5c2141ef4ba6965ec107d936843c72f96f879e0f0b8fe168ce9bf08e059",
+  "sha256_indice": "832e034c8065080a1a49f6d1cedf20a84e23c72aa6e1c6fc17d8fc43bd5f92d7",
   "fuentes_consultadas": [
     {
       "nombre": "Índice de estadísticas",
       "url": "https://www.sugese.fi.cr/cr/es/estadisticas.html",
       "resultado": "accesible",
-      "sha256": "47a7c5c2141ef4ba6965ec107d936843c72f96f879e0f0b8fe168ce9bf08e059"
+      "sha256": "832e034c8065080a1a49f6d1cedf20a84e23c72aa6e1c6fc17d8fc43bd5f92d7"
     },
     {
       "nombre": "Mapa público del sitio",
