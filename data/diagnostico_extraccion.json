@@ -1,12 +1,12 @@
 {
-  "revisado_utc": "2026-12-21T22:05:17+00:00",
+  "revisado_utc": "2026-12-28T23:49:34+00:00",
   "tipo": "diagnostico_sin_extraccion_validada",
   "pagina_estadisticas": "https://www.sugese.fi.cr/cr/es/estadisticas.html",
   "reporte_powerbi": "https://app.powerbi.com/view?r=eyJrIjoiNzY4OWNlNjItM2Y5ZC00ZDUxLWI3ODgtMGNmZTE1M2MyNmIwIiwidCI6IjYxOGQwYTQ1LTI1YTYtNDYxOC05ZjgwLThmNzBhNDM1ZWU1MiJ9",
   "sitio": {
     "http": 200,
     "bytes": 88022,
-    "sha256": "47a7c5c2141ef4ba6965ec107d936843c72f96f879e0f0b8fe168ce9bf08e059",
+    "sha256": "b0522dbd740847021b914d9d5941e379496123fb5b1efbd4996ebae53bed4b4c",
     "enlaces_relevantes": [
       {
         "texto": "Boletines",
